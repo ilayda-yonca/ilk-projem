@@ -16,6 +16,12 @@ HTML, CSS ve JavaScript kullanılarak geliştirilmiş modern bir yapılacaklar l
 - Görevleri tarayıcıda kaydetme
 - Sayfa yenilendiğinde görevleri koruma
 
+## Nasıl Çalıştırılır?
+1. GitHub deposundan proje dosyalarını indirin.
+2. İndirilen ZIP dosyasını bir klasöre çıkarın.
+3. index.html dosyasını bir web tarayıcısında açın.
+4. Uygulama kullanıma hazırdır.
+
 ## Geliştirici
 İlayda Yonca
 
